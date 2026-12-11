@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Database and student records
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Student photos and face encodings (biometric data)
+static/Files/Images/*
+EncodeFile.p
+
+# Environment variables / API keys
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+serviceAccountKey.json
